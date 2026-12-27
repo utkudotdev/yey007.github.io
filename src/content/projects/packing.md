@@ -1,6 +1,6 @@
 ---
 title: Packing Robot
-order: 2
+order: 3
 image: ../images/packer.png
 imageAlt: An example run of the 3D pose registration algorithm.
 ---

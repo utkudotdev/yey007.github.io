@@ -21,9 +21,9 @@ const { Content } = await entry.render();
     onclick=`location.href='/${entry.collection}#${entry.id.slice(0, -3)}'`
 >
     <Image
-        src={entry.data.image}
-        alt={entry.data.imageAlt}
-        class="aspect-square h-full w-auto max-w-[20%] self-center rounded-md object-cover"
+        src={entry.data.mainImage ?? entry.data.image}
+        alt={entry.data.mainImageAlt ?? entry.data.imageAlt}
+        class=`aspect-square h-full w-auto max-w-[20%] self-center rounded-md ${entry.data.imageStyle ?? "object-cover"}`
     />
     <div class="pl-4">
         <div class="flex justify-between">

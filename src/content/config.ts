@@ -6,7 +6,10 @@ const projectSchema = ({ image }: { image: ImageFunction }) =>
         link: z.string().url().optional(),
         image: image(),
         imageAlt: z.string(),
+        mainImage: image().optional(),
+        mainImageAlt: z.string().optional(),
         order: z.number(),
+        imageStyle: z.string().optional(),
     });
 
 const projectsCollection = defineCollection({

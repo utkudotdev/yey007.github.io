@@ -10,18 +10,28 @@ import Link from "../components/nav/Link.astro";
         <section class="pt-8">
             <h1 class="text-2xl">Utku Melemetci, <RollingDisplay /></h1>
             <p class="pt-4">
-                Hi! I'm Utku. I'm a 3rd year undergraduate CS student at Cornell
+                Hi! I'm Utku. I'm a senior undergraduate CS student at Cornell
                 University. I'm interested in tackling challenging problems in
                 <strong class="font-semibold">
-                    robotics, low-level and systems software, and computer
-                    vision.
+                    multi-robot systems and hardware acceleration for robotics.
                 </strong>
+                I believe scaling robotics is essential for both improving lives today
+                (ex. automating dangerous work) and expanding humanity's future
+                capabilities (ex. becoming multiplanetary). I think developing reliable
+                multi-robot systems and co-designing efficient chips and algorithms
+                that run on-robot are important steps towards this goal.
+            </p>
+            <p class="pt-4">
                 I am fundamentally curious and value learning; I enjoy working in
                 researchy environments where I have ample opportunity to obtain new
                 knowledge and experiment with new ideas.
             </p>
             <p class="pt-4">
-                As a researcher, I've had the pleasure of working with <Link
+            As a researcher, I've had the pleasure of working with <Link
+                    to="https://jakewelde.com/"
+                    text="Dr. Jake Welde"
+                /> and
+                <Link
                     to="https://www.engineering.cornell.edu/people/kirstin-hagelskjaer-petersen/"
                     text="Dr. Kirstin Petersen"
                 /> at Cornell, <Link
@@ -46,22 +56,22 @@ import Link from "../components/nav/Link.astro";
                 />.
             </p>
             <section class="pt-8">
-                <h1 class="text-2xl">projects</h1>
-                <ProjectPreviewList collection="projects" previewCount={2} />
-                <Link
-                    class="mt-2 block w-fit font-semibold"
-                    to="/projects"
-                    text="...more"
-                />
+                <h1 class="text-2xl">research</h1>
+                <ProjectPreviewList collection="research" previewCount={Number.POSITIVE_INFINITY} />
+                <!-- <Link -->
+                <!--     class="mt-2 block w-fit font-semibold" -->
+                <!--     to="/research" -->
+                <!--     text="...more" -->
+                <!-- /> -->
             </section>
             <section class="pt-8">
-                <h1 class="text-2xl">research</h1>
-                <ProjectPreviewList collection="research" previewCount={2} />
-                <Link
-                    class="mt-2 block w-fit font-semibold"
-                    to="/research"
-                    text="...more"
-                />
+                <h1 class="text-2xl">projects</h1>
+                <ProjectPreviewList collection="projects" previewCount={Number.POSITIVE_INFINITY} />
+                <!-- <Link -->
+                <!--     class="mt-2 block w-fit font-semibold" -->
+                <!--     to="/projects" -->
+                <!--     text="...more" -->
+                <!-- /> -->
             </section>
         </section>
     </main>
